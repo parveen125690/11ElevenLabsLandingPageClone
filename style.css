@@ -1,0 +1,99 @@
+body{
+    margin : 0px;
+}
+#frame{
+    min-height : 100vh;
+    display : flex;
+    flex-direction : column;
+    justify-content : space-between;
+    align-items : center;
+}
+#header{
+    
+    display : flex;
+    flex-direction : column;
+    height : 100px;
+    font-size : 20px;
+    font-weight: bold;
+    width : 100%;
+    justify-content : end;
+    align-items : center;
+    font-family: 'Hyperlegible', sans-serif;
+
+}
+#image{
+    display: flex; 
+    align-items: center;
+    margin : 0 0 0 7px;
+}
+#footer{
+    padding : 0 4px 0 4px;
+}
+#createacc{
+    font-size : 30px;
+    font-weight: bold;
+    font-family: 'Atkinson Hyperlegible', sans-serif;
+}
+#signup{
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+    border : 1px solid gray;
+    border-radius : 10px;
+    width : 350px;
+    height : 40px;
+    margin : 14px;
+    font-weight : bold;
+    font-family: 'Hyperlegible', sans-serif;
+    font-size : 15px;
+    color : rgb(97, 93, 93);
+}
+#signup2{
+    display : flex;
+    justify-content : space-between;
+    align-items : center;
+    border : 1px solid gray;
+    border-radius : 10px;
+    width : 350px;
+    height : 40px;
+    margin : 14px;
+    font-weight : bold;
+    font-family: 'Hyperlegible', sans-serif;
+    font-size : 15px;
+    color : rgb(255, 255, 255);
+    background-color: rgba(144, 144, 151, 0.9);
+
+}
+#input{
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    border : 1px solid gray;
+    border-radius : 10px;
+    width : 350px;
+    height : 40px;
+    margin : 14px;
+    font-weight : bold;
+}
+#account{
+    display : flex;
+    flex-direction : column;
+    justify-content : center;
+    align-items : center;
+    flex : 1;
+    background-color : rgb(255, 255, 255);
+    display : flex;
+    width : 100%;
+}
+#foot{
+    display : flex;
+    height : 50px;
+    font-size : 14px;
+    width : 100%;
+    justify-content : center;
+    align-items : center;
+    background-color : rgb(250, 248, 248);
+    font-family: 'Hyperlegible', sans-serif;
+    color : rgb(128, 125, 125);
+    border : 0.5px solid rgb(249, 244, 244);
+}
